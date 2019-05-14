@@ -3,48 +3,6 @@
         <details>
             <summary>Final Project Information</summary>
             <ul>
-                <li>
-                    <details>
-                        <summary>Status Reports</summary>
-                        <ul>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-1">Status
-                                    Report #
-                                    1</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-2">Status
-                                    Report # 2
-                                </a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-3">Status
-                                    Report #
-                                    3</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-4">Status
-                                    Report #
-                                    4</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-5">Status
-                                    Report #
-                                    5</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Reprot-6">Status
-                                    Report #
-                                    6</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-7">Status
-                                    Report #
-                                    7</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-8">Status
-                                    Report #
-                                    8</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-9">Status
-                                    Report #
-                                    9</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-10">Status
-                                    Report #
-                                    10</a>
-                            </li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Status-Report-11">Status
-                                    Report #
-                                    11</a>
-                            </li>
-                        </ul>
-                    </details>
-                </li>
                 <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/GitHub-Policy">Configuration
                         Management</a></li>
                 <li>

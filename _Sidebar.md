@@ -218,14 +218,4 @@
             </ul>
         </details>
     </li>
-    <li>
-        <details>
-            <summary>Initial Documentation</summary>
-            <ul>
-                <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Project-Proposal">Project Proposal</a>
-                </li>
-                <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Team-Charter">Team Charter</a></li>
-            </ul>
-        </details>
-    </li>
 </ul>

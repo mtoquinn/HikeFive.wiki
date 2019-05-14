@@ -7,23 +7,9 @@
                     <details>
                         <summary>Requirements</summary>
                         <ul>
-                            <li>
-                                <details>
-                                    <summary>High-Level Requirements</summary>
-                                    <ul>
-                                        <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/High-Level-Requirement:-User-should-be-able-to-login-and-register-and-account">Login
-                                                & Register</a></li>
-                                        <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/High-Level-Requirement:-Users-and-groups-should-be-able-to-have-profiles-and-post-walls">Profiles
-                                                & Groups</a></li>
-                                        <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/High-Level-Requirement:-Users-should-be-able-to-use-a-matchmaking-system">Matchmaking
-                                                System</a></li>
-                                    </ul>
-                                </details>
+                            <li><a href="https://github.com/mtoquinn/HikeFive/wiki/High-Level-Requirements">High Level Requirements</a>
                             </li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Non-Functional-Requirements">Non-Functional
+                            <li><a href="https://github.com/mtoquinn/HikeFive/wiki/Non-Functional-Requirements">Non-Functional
                                     Requirements</a></li>
                         </ul>
                     </details>
@@ -32,14 +18,14 @@
                     <details>
                         <summary>Architecture & Design</summary>
                         <ul>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/High-level-architecture">High-Level
+                            <li><a href="https://github.com/mtoquinn/HikeFive/wiki/High-level-architecture">High-Level
                                     Architecture</a></li>
                             <li><a
-                                    href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Overview-of-Architectural-Pattern">Architectural
+                                    href="https://github.com/mtoquinn/HikeFive/wiki/Overview-of-Architectural-Pattern">Architectural
                                     Pattern</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/MVC-Pattern">MVC Pattern</a>
+                            <li><a href="https://github.com/mtoquinn/HikeFive/wiki/MVC-Pattern">MVC Pattern</a>
                             </li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Logical-components">Logical
+                            <li><a href="https://github.com/mtoquinn/HikeFive/wiki/Logical-components">Logical
                                     Components</a>
                             </li>
                         </ul>
@@ -49,10 +35,10 @@
                     <details>
                         <summary>Implementation</summary>
                         <ul>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/blob/master/License.md">License</a>
+                            <li><a href="https://github.com/mtoquinn/HikeFive/blob/master/License.md">License</a>
                             </li>
                             <li><a
-                                    href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Onboarding-Process">Onboarding</a>
+                                    href="https://github.com/mtoquinn/HikeFive/wiki/Onboarding-Process">Onboarding</a>
                             </li>
                         </ul>
                     </details>
@@ -61,10 +47,10 @@
                     <details>
                         <summary>Testing</summary>
                         <ul>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Overall-Testing-Strategy">Testing
+                            <li><a href="https://github.com/mtoquinn/HikeFive/wiki/Overall-Testing-Strategy">Testing
                                     Strategy</a>
                             </li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing-Information">Testing
+                            <li><a href="https://github.com/mtoquinn/HikeFive/wiki/Testing-Information">Testing
                                     Information</a>
                             </li>
                             <li>
@@ -76,38 +62,38 @@
                                                 <summary>Group</summary>
                                                 <ul>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group---Wall">Wall</a>
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group---Wall">Wall</a>
                                                     </li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group---About">About</a>
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group---About">About</a>
                                                     </li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group---Trips">Trips</a>
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group---Trips">Trips</a>
                                                     </li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group-Calendar">Calendar</a>
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group-Calendar">Calendar</a>
                                                     </li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group---Members">Members</a>
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group---Members">Members</a>
                                                     </li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group---Join-Group">Join
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group---Join-Group">Join
                                                             Group</a></li>
                                                     <li>
                                                         <details>
                                                             <summary>Group Settings</summary>
                                                             <ul>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group--Settings--Edit-Group">Edit
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group--Settings--Edit-Group">Edit
                                                                         Group</a></li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group-Settings-Edit-Trips">Edit
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group-Settings-Edit-Trips">Edit
                                                                         Trips</a></li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group-Settings-Edit-Events">Edit
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group-Settings-Edit-Events">Edit
                                                                         Events</a></li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Group--Settings-Delete-Group">Delete
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Group--Settings-Delete-Group">Delete
                                                                         Group</a></li>
                                                             </ul>
                                                         </details>
@@ -120,14 +106,14 @@
                                                 <summary>Groups</summary>
                                                 <ul>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Groups-Create">Create
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Groups-Create">Create
                                                             A
                                                             Group</a></li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Groups-Search">Search
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Groups-Search">Search
                                                             Groups</a></li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Groups--My-Groups">My
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Groups--My-Groups">My
                                                             Groups</a></li>
                                                 </ul>
                                             </details>
@@ -141,13 +127,13 @@
                                                             <summary>User Profile</summary>
                                                             <ul>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Profile-Wall">Wall</a>
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Profile-Wall">Wall</a>
                                                                 </li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Profile-About">About</a>
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Profile-About">About</a>
                                                                 </li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Profile-Trips">Trips</a>
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Profile-Trips">Trips</a>
                                                                 </li>
                                                             </ul>
                                                         </details>
@@ -157,16 +143,16 @@
                                                             <summary>User Settings</summary>
                                                             <ul>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Profile-Settings-Edit-Profile">Edit
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Profile-Settings-Edit-Profile">Edit
                                                                         Profile</a></li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Profile-Settings-Edit-Trips">Edit
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Profile-Settings-Edit-Trips">Edit
                                                                         Trips</a></li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Profile-Settings-Change-Password">Change
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Profile-Settings-Change-Password">Change
                                                                         Password</a></li>
                                                                 <li><a
-                                                                        href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Profile-Settings-Delete-Account">Delete
+                                                                        href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Profile-Settings-Delete-Account">Delete
                                                                         Account</a></li>
                                                             </ul>
                                                         </details>
@@ -179,35 +165,35 @@
                                                 <summary>Matchmaking</summary>
                                                 <ul>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Matchmaking-Landing">Landing</a>
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Matchmaking-Landing">Landing</a>
                                                     </li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Matchmaking-Match-Form">Match
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Matchmaking-Match-Form">Match
                                                             Form</a>
                                                     </li>
                                                     <li><a
-                                                            href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Matchmaking-Matches">Matches</a>
+                                                            href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Matchmaking-Matches">Matches</a>
                                                     </li>
                                                 </ul>
                                             </details>
                                         </li>
                                         <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Navbar">Navbar</a>
+                                                href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Navbar">Navbar</a>
                                         </li>
                                         <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Register">Register</a>
+                                                href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Register">Register</a>
                                         </li>
                                         <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Wall">Wall</a>
+                                                href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Wall">Wall</a>
                                         </li>
                                         <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Login">Login</a>
+                                                href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Login">Login</a>
                                         </li>
                                         <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Landing">Landing</a>
+                                                href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Landing">Landing</a>
                                         </li>
                                         <li><a
-                                                href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Testing:-Create-Profile">Create
+                                                href="https://github.com/mtoquinn/HikeFive/wiki/Testing:-Create-Profile">Create
                                                 Profile</a></li>
                                     </ul>
                                 </details>

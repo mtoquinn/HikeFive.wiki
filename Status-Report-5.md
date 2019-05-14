@@ -1,4 +1,0 @@
-1.	What have you accomplished since the last report? ANS: We finished sprint 2 and pushed a few tasks from it to our current sprint. Specifically we fixed the comment so that they refresh in live time without reloading the page, fixed the add trips section, changed the homepage background, fixed the like button, and did some other more general maintenance that was needed.
-2.	What do you plan to accomplish over the next week? ANS: Fully implement the user profile option bar, finish all parts of the settings page, fix the routing on the signup process, Add a friend function, implement user search, and implement a notification system. 
-We have two weeks to complete all of this thanks to spring break and we should be fully back on schedule at the end of spring break. 
-3.	What, if anything, is blocking your way? ANS: Time is our biggest constraint right now, we have midterms at the moment so we have gotten less done as a group. 

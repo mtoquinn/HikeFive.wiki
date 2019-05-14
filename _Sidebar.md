@@ -1,11 +1,8 @@
 <ul>
     <li>
         <details>
-            <summary>Final Project Information</summary>
+            <summary>HikeFive Information</summary>
             <ul>
-                <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/GitHub-Policy">Configuration
-                        Management</a></li>
-                <li>
                     <details>
                         <summary>Requirements</summary>
                         <ul>

@@ -3,6 +3,7 @@
         <details>
             <summary>HikeFive Information</summary>
             <ul>
+<li>
                     <details>
                         <summary>Requirements</summary>
                         <ul>

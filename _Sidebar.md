@@ -54,14 +54,6 @@
                             <li><a
                                     href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Onboarding-Process">Onboarding</a>
                             </li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/GitHub-Policy">GitHub
-                                    Policy</a>
-                            </li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Linter-Usage">Linter
-                                    Info</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Technologies-Used">Technologies
-                                    used</a>
-                            </li>
                         </ul>
                     </details>
                 </li>

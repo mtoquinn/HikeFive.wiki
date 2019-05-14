@@ -1,1 +1,1 @@
-Welcome to the Hike-Five wiki!
+# Welcome to the HikeFive wiki!

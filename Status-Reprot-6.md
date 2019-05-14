@@ -1,0 +1,3 @@
+1.	What have you accomplished since the last report? ANS: Sprint 3 has been completed except few more bugs still need to be fix. Not everyone get a chance to work during spring break there are few functions that got push to later sprint. Mainly the team has been fixing bugs for demo and group function had been implemented.
+2.	What do you plan to accomplish over the next week? ANS: Fix more bugs, make sure the system is stable that most of the bugs are fix. Start working on searching function and map implementation.  
+3.	What, if anything, is blocking your way? ANS: Everything is kind of on track we should be able to finish what we need to do and have a fully work product at the end of the semester. 

@@ -1,0 +1,104 @@
+### Group.js
+* handle
+* name
+* avatar
+* background
+* zip
+* country
+* skillstatus
+* climber
+* travel
+* camp
+* bio
+* ownerid
+* trip: 
+  * name
+  * date
+  * location
+  * description
+  * difficulty
+* social:
+  * youtube
+  * twitter
+  * facebook
+  * instagram
+* events:
+  * name
+  * start
+  * end
+  * location
+  * description
+* date
+* teammember
+
+### PersonPost.js
+* user
+* handle
+* text
+* name
+* avatar
+* likes: 
+  * user
+* comments: 
+  * user
+  * text
+  * name
+  * avatar
+  * date
+* date
+
+### Post.js
+* user
+* text
+* name
+* avatar
+* likes: 
+  * user
+* comments: 
+  * user
+  * text
+  * name
+  * avatar
+  * date
+* date
+
+### Profile.js
+* user
+* handle
+* avatar
+* background
+* zip
+* country
+* skillstatus
+* climber
+* travel
+* camp
+* bio
+* trip: 
+  * name
+  * date
+  * location
+  * description
+  * difficulty
+* match:
+  * skillMin
+  * skillMax
+  * travel
+  * camp
+  * climber
+  * country
+* social:
+  * youtube
+  * twitter
+  * facebook
+  * instagram
+* date
+
+### User.js
+* name
+* profile_avatar
+* email
+* password
+* create_profile
+* date
+

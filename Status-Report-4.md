@@ -1,0 +1,3 @@
+1.	What have you accomplished since the last report? : We have fixed minor bugs in the website, built a user post wall, added inline commenting on posts, and created a settings page. 
+2.	What do you plan to accomplish over the next week? : Fix the commenting so that the page does not have to refresh to see new comments, finalize the create profile page and edit profile page, Implement a password change function, implement a way to add trips in the profile page, and thoroughly test everything we have built thus far. Also we will build our next presentation. 
+3.	What, if anything, is blocking your way? : As of right now we are making good progress and we should be back on schedule by the end of this week. 

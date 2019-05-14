@@ -42,10 +42,6 @@
                             <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Logical-components">Logical
                                     Components</a>
                             </li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Important-Classes-and-Files">Important
-                                    Classes and Files</a></li>
-                            <li><a href="https://github.com/ECU-CSCI-4230/HikeFive/wiki/Database-Schema-File-Layout">Database
-                                    Schema</a></li>
                         </ul>
                     </details>
                 </li>
